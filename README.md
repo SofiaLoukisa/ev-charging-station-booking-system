@@ -350,6 +350,69 @@ The deployed frontend uses the Railway backend API URL.
 | `PUT` | `/api/users/{id}` | Admin |
 | `DELETE` | `/api/users/{id}` | Admin |
 
+
+## Deployment Screenshots
+
+### Frontend — Charging Stations Map
+
+![Charging Stations Map](Deployment%20Screenshots/Screenshot%202026-05-15%20082920.png)
+
+The deployed frontend showing the interactive Leaflet/OpenStreetMap map with EV charging stations listed and pinned across London.
+
+### Backend API — Stations Endpoint
+
+![Stations API Response](Deployment%20Screenshots/Screenshot%202026-05-15%20083123.png)
+
+Raw JSON response from the deployed backend at `/api/stations`, confirming the API is live and returning station data.
+
+### Railway Dashboard — Services Overview
+
+![Railway Dashboard](Deployment%20Screenshots/Screenshot%202026-05-15%20083225.png)
+
+Railway project dashboard showing the three deployed services: `web` (Spring Boot backend), `Postgres` (database), and `frontend` (static site).
+
+### Railway Deploy Logs — Request Logging
+
+![Deploy Logs](Deployment%20Screenshots/Screenshot%202026-05-15%20083259.png)
+
+Backend deploy logs on Railway showing the custom `RequestLoggingFilter` output with timestamps, HTTP methods, URIs, status codes, durations, and the `instance=railway-web-1` identifier.
+
+### Railway HTTP Logs — API Traffic
+
+![HTTP Logs](Deployment%20Screenshots/Screenshot%202026-05-15%20083318.png)
+
+Railway HTTP logs showing live API traffic including GET, POST, and OPTIONS requests to `/api/stations`, `/api/auth/login`, `/api/connectors`, `/api/slots`, and `/api/bookings` — all returning `200` status.
+
+### Railway HTTP Logs — Booking Operations
+
+![HTTP Logs Continued](Deployment%20Screenshots/Screenshot%202026-05-15%20083332.png)
+
+Continued HTTP logs showing booking CRUD operations: GET, PUT, and DELETE requests to `/api/bookings` endpoints, all returning `200` status.
+
+### Frontend — Booking a Charging Slot
+
+![Booking Flow](Deployment%20Screenshots/Screenshot%202026-05-15%20083412.png)
+
+A driver selecting a date, viewing available time slots for a connector, and receiving a "Booking confirmed!" notification after booking.
+
+### Frontend — My Bookings View
+
+![My Bookings](Deployment%20Screenshots/Screenshot%202026-05-15%20083430.png)
+
+The driver's My Bookings panel showing a cancelled booking and a confirmed booking, with Modify and Cancel action buttons.
+
+### Frontend — Admin Bookings Management
+
+![Admin Dashboard](Deployment%20Screenshots/Screenshot%202026-05-15%20083447.png)
+
+The admin dashboard displaying all bookings across drivers with booking statuses (CONFIRMED, CANCELLED) and management actions.
+
+### Frontend — Driver View with DevTools
+
+![Driver View with DevTools](Deployment%20Screenshots/Screenshot%202026-05-15%20083630.png)
+
+Driver's My Bookings view alongside the browser DevTools, showing successful API responses from the deployed Railway backend.
+
 ## Deployment Evidence
 
 Deployment evidence is documented in:
