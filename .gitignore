@@ -1,0 +1,61 @@
+# macOS
+.DS_Store
+
+# IDEs and editors
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+
+# Java / Maven
+*.class
+*.jar
+*.war
+*.ear
+dependency-reduced-pom.xml
+release.properties
+**/target/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# IntelliJ
+out/
+
+# Logs
+*.log
+logs/
+
+# Runtime files
+*.pid
+*.seed
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Node / Frontend
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Build output
+dist/
+build/
+
+# Coverage
+coverage/
+
+# OS
+Thumbs.db
+
+# Misc
+.DS_Store
+
