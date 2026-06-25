@@ -1,14 +1,5 @@
 # VoltSpot — EV Charging Station Booking System
 
-**Team 3 — CCS3341 Cloud Computing**
-
-Sofia Loukisa | CSY23106
-
-Anastasia Kouridaki | CSY23094
-
-Evangelos Dimovits | CSY22106
-
-
 VoltSpot is a cloud deployed EV charging station booking system. It includes a Spring Boot REST API, a static browser based frontend, JWT authentication, role based access control, Railway PostgreSQL persistence and request logging suitable for multi instance deployment evidence.
 
 ## Live Deployment
